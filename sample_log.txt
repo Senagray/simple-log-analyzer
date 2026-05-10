@@ -1,0 +1,5 @@
+INFO User login successful
+WARNING Suspicious login detected
+ERROR Connection failed
+INFO System started
+FAILED Password attempt
